@@ -16,7 +16,8 @@ def run_quiz():
         else:
             print(f"❌ Wrong! The answer was: {item['answer']}")
             
-    print(f"\nFinal Score: {score}/{len(engine.questions)}")
+    percentage = (score / len(engine.questions)) * 100
+    print(f"\nFinal Score: {score}/{len(engine.questions)} ({percentage}%)")
 
 if __name__ == "__main__":
     run_quiz()
